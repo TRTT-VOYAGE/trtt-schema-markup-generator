@@ -1,4 +1,4 @@
-# trtt-schema-markup-generator
+# TRTT Schema Markup Generator
 
 **TRTT Voyage · Original Project Workspace**
 
