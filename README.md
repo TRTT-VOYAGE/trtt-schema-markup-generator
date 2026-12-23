@@ -1,4 +1,4 @@
-# trtt-schema-markup-generator
+# TRTT Schema Markup Generator
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
